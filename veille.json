@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "category": "Sauvegardes",
+      "title": "Veeam Backup & Replication 13.2 Released – Expanded Platforms, Stronger Identity Recovery, and the Windows-to-Appliance Migration Path We’ve Been Waiting For",
+      "summary": "Hey everyone, Vladan here again. I’ve been covering Veeam since the early days (version 3.0 era), and the v13 family has been one of the more significant architectural shifts we’ve seen. After the big changes in v13…",
+      "link": "https://www.vladan.fr/veeam-backup-replication-13-2-released-expanded-platforms-stronger-identity-recovery-and-the-windows-to-appliance-migration-path-weve-been-waiting-for/",
+      "date": "2026-12-02",
+      "source": "Vladan"
+    },
     {
       "category": "Sauvegardes",
       "title": "NAKIVO Backup & Replication v11.3 – The Release That Makes Leaving VMware for Proxmox Actually Practical",
